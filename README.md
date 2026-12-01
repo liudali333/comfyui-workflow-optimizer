@@ -182,3 +182,12 @@ python scripts\workflow_audit.py --workflow workflow.json --comfy-root D:\ComfyU
 ---
 
 如果这个项目对你有帮助，欢迎 Star 支持。
+
+## 联系 / 加入 AI 群
+
+欢迎交流 AI 工具、Agent、ComfyUI 与自动化实践，分享学习资源。
+
+| 联系作者 | 加入 AI 交流学习群 |
+| :---: | :---: |
+| 微信二维码见上方「联系作者」 | <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/group-wechat-qr.png" width="160" alt="AI交流学习微信群二维码"> |
+| 添加微信请备注「github」 | 扫码进群；若群二维码失效，可添加作者微信咨询 |
